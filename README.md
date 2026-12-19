@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Martim Martins 👋
 
-<!--
-**martimpmartins08/martimpmartins08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Development Student at the University of Aveiro
+📍 Portugal
+💻 Interested in Backend Development, APIs and Networking
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently studying Programming and Information Systems.
+- Learning Python, Git and REST APIs.
+- Interested in Software Engineering and Databases.
+- Building personal projects to improve my skills.
+
+## Technologies
+
+### Programming Languages
+- Python
+- C 
+- JavaScript
+- PHP
+
+### Web Development
+- HTML5
+- CSS3
+
+### Databases
+- SQL Server
+- MySQL
+
+### Tools
+- Git & GitHub
+- VS Code
+- Cisco Packet Tracer
+
+## Currently Learning
+
+- REST APIs
+- Object-Oriented Programming
+- Git and GitHub
+- Software Engineering
